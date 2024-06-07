@@ -15,6 +15,9 @@
 12. run the command `sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3 gcc-mips-linux-gnu`
 13. enter command `sudo apt install git`
 14. install GitHub for desktop from [here](https://desktop.github.com/)
+15. install vscode from [here](https://code.visualstudio.com/docs/?dv=win64user)
+16. install the WSL [extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl) extension for VScode
+17. install the C/
 ### Chromebook
 1. go to settings
 2. go to About ChromeOS
@@ -23,7 +26,11 @@
 5. enter commands `sudo apt update` and `sudo apt upgrade`
 6. enter command `sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3 gcc-mips-linux-gnu`
 7. enter command `sudo apt install git`
-8. 
+8. enter command `wget -qO - https://apt.packages.shiftkey.dev/gpg.key | gpg --dearmor | sudo tee /usr/share/keyrings/shiftkey-packages.gpg > /dev/null`
+9. enter command `sudo sh -c 'echo "deb [arch=amd64 signed-by=/usr/share/keyrings/shiftkey-packages.gpg] https://apt.packages.shiftkey.dev/ubuntu/ any main" > /etc/apt/sources.list.d/shiftkey-packages.list'`
+10. enter command `sudo apt update`
+11. enter command `sudo apt install github-desktop`
+12. once installation is finished, enter command `github desktop`
 ## setting up the repository
 1. once setupped, press file and clone repository
 2. set path to `U:\home\<username>`, obviously replacing `<username>` with your Ubuntu username
